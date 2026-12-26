@@ -201,6 +201,7 @@
   {"a": "run", "n": "Look, fix three, again", "d": "Look at your own work, fix the three weakest things, repeat.", "on": "2026-12-26", "used": true},
   {"a": "reel", "n": "Direct, don't describe", "d": "Decide the look, the one big moment and the pause before asking.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Endings that react", "d": "The last screen shows the thing and answers what you do.", "on": "2026-12-26", "used": false},
-  {"a": "soft", "n": "Show what is taken", "d": "Booked times are crossed out, so nobody has to ask.", "on": "2026-12-26", "used": false}
+  {"a": "soft", "n": "Show what is taken", "d": "Booked times are crossed out, so nobody has to ask.", "on": "2026-12-26", "used": false},
+  {"a": "sell", "n": "The council", "d": "Three expert methods argue, one is picked to disagree, then one small test decides.", "on": "2026-12-26", "used": false}
  ]
 }
