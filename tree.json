@@ -1,11 +1,35 @@
 {
  "areas": [
-  {"id": "soft", "name": "System software", "line": "Sites, apps and tools for clients"},
-  {"id": "reel", "name": "Instagram reels", "line": "Scripts, edits and sound"},
-  {"id": "sell", "name": "Sales", "line": "Talking to owners, pricing, proof"},
-  {"id": "safe", "name": "Security", "line": "Keeping data, accounts and clients safe"},
-  {"id": "flow", "name": "Smoothness", "line": "Faster, cheaper, fewer mistakes"},
-  {"id": "mind", "name": "Thinking", "line": "How problems get solved"}
+  {
+   "id": "soft",
+   "name": "System software",
+   "line": "Sites, apps and tools for clients"
+  },
+  {
+   "id": "reel",
+   "name": "Instagram reels",
+   "line": "Scripts, edits and sound"
+  },
+  {
+   "id": "sell",
+   "name": "Sales",
+   "line": "Talking to owners, pricing, proof"
+  },
+  {
+   "id": "safe",
+   "name": "Security",
+   "line": "Keeping data, accounts and clients safe"
+  },
+  {
+   "id": "flow",
+   "name": "Smoothness",
+   "line": "Faster, cheaper, fewer mistakes"
+  },
+  {
+   "id": "mind",
+   "name": "Thinking",
+   "line": "How problems get solved"
+  }
  ],
  "items": [
   {"a": "soft", "n": "Craft pipeline", "d": "Eight steps from what a customer says to working software.", "on": "2026-12-24", "used": true},
@@ -20,7 +44,6 @@
   {"a": "soft", "n": "Legal check", "d": "Privacy, refunds and consent before a real launch.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Forgotten searches", "d": "Find searches a site shows up for but never answers.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Motion libraries", "d": "Five places to borrow one good movement from.", "on": "2026-12-26", "used": false},
-
   {"a": "reel", "n": "Style reader", "d": "Measures how a reel was cut, graded and timed.", "on": "2026-11-29", "used": true},
   {"a": "reel", "n": "Clean cut-out", "d": "Lifts a person off any background, hair included.", "on": "2026-12-02", "used": true},
   {"a": "reel", "n": "HyperFrames", "d": "Outside skill: turns web pages into video.", "on": "2026-12-10", "used": true},
@@ -37,29 +60,30 @@
   {"a": "reel", "n": "Pause reel", "d": "A list too long to read once, so people stop.", "on": "2026-12-26", "used": false},
   {"a": "reel", "n": "Layered collage", "d": "Old pictures cut into layers with a flying camera.", "on": "2026-12-26", "used": false},
   {"a": "reel", "n": "Steady characters", "d": "Three-panel sheet keeps an invented face the same.", "on": "2026-12-26", "used": false},
-
   {"a": "sell", "n": "Demo maker", "d": "A shop's own demo before the visit.", "on": "2026-12-01", "used": true},
   {"a": "sell", "n": "Radar", "d": "Who already sells it, at what price, what they miss.", "on": "2026-12-26", "used": true},
   {"a": "sell", "n": "Sales mod", "d": "What to check, show and say in the room.", "on": "2026-12-26", "used": false},
   {"a": "sell", "n": "Tricks, made honest", "d": "Pressure tactics turned into true ones.", "on": "2026-12-26", "used": false},
   {"a": "sell", "n": "One number trial", "d": "Agree what to count before the free month starts.", "on": "2026-12-26", "used": false},
   {"a": "sell", "n": "Hidden competitors", "d": "What else would they spend the money on?", "on": "2026-12-26", "used": false},
-
   {"a": "safe", "n": "Secret guard", "d": "Stops keys and private files from being opened.", "on": "2026-12-01", "used": true},
   {"a": "safe", "n": "Read before install", "d": "Licence, hooks and code checked first.", "on": "2026-12-01", "used": true},
   {"a": "safe", "n": "Client data stays home", "d": "Never sent to outside AI without a yes.", "on": "2026-12-19", "used": true},
   {"a": "safe", "n": "Security review", "d": "A full pass before anything holds real data.", "on": "2026-12-01", "used": false},
-
   {"a": "flow", "n": "Skill organiser", "d": "Picks the right skill for each message.", "on": "2026-12-01", "used": true},
   {"a": "flow", "n": "Scripts before tokens", "d": "Anything repeated becomes a script.", "on": "2026-12-20", "used": true},
   {"a": "flow", "n": "Check once at the end", "d": "Say what done looks like, then test once.", "on": "2026-12-26", "used": true},
   {"a": "flow", "n": "Batch link reader", "d": "Many reels read in one pass, videos deleted.", "on": "2026-12-26", "used": true},
   {"a": "flow", "n": "Second brain on call", "d": "Another AI drafts text and pictures.", "on": "2026-12-26", "used": true},
   {"a": "flow", "n": "Small-laptop rendering", "d": "Pieces that resume after a crash.", "on": "2026-12-26", "used": true},
-
   {"a": "mind", "n": "Clarity", "d": "One idea at a time, with one real example.", "on": "2026-12-24", "used": true},
   {"a": "mind", "n": "Logic check", "d": "Can it really work, and what would break it?", "on": "2026-12-24", "used": true},
   {"a": "mind", "n": "Architect", "d": "See the system under the problem.", "on": "2026-12-24", "used": true},
-  {"a": "mind", "n": "Game theory", "d": "Think about the other person's move first.", "on": "2026-12-26", "used": false}
+  {"a": "mind", "n": "Game theory", "d": "Think about the other person's move first.", "on": "2026-12-26", "used": false},
+  {"a": "sell", "n": "Unit, levers, stress, lock", "d": "Four questions that explain how any business makes money.", "on": "2026-12-26", "used": false},
+  {"a": "sell", "n": "Honest nudges", "d": "Real head starts only. No fake timers, reviews or traps.", "on": "2026-12-26", "used": false},
+  {"a": "reel", "n": "Three idea pictures", "d": "Borrow a shape, play with size, or frame inside a frame.", "on": "2026-12-26", "used": false},
+  {"a": "mind", "n": "Second-order thinking", "d": "After the first result, ask what everyone does next.", "on": "2026-12-26", "used": false},
+  {"a": "soft", "n": "Picture before code", "d": "Start from a real or made photograph, never from drawn dots.", "on": "2026-12-26", "used": true}
  ]
 }

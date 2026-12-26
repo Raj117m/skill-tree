@@ -3,21 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>AtomZ skill tree: everything it can do, growing</title>
-<meta name="description" content="A living map of the skills behind AtomZ: software, reels, sales, security, smoothness and thinking.">
-<meta property="og:title" content="AtomZ skill tree"><meta property="og:description" content="Watch it grow, one skill at a time."><meta property="og:type" content="website">
-<meta name="theme-color" content="#0b0b0c">
+<title>AMARA Brain Neurons: what it knows, as it grows</title>
+<meta name="description" content="Six cells, one for each kind of work. Touch a cell to see every skill growing on it.">
+<meta property="og:title" content="AMARA Brain Neurons"><meta property="og:description" content="Six cells, one for each kind of work. The glowing one just learned something."><meta property="og:type" content="website"><meta property="og:image" content="https://raj117m.github.io/skill-tree/img/field-l-bone.webp">
+<meta name="theme-color" content="#090808">
 <link rel="icon" href="icon.png">
+<link rel="preload" as="image" href="img/field-p-bone.webp" media="(max-aspect-ratio: 1/1)"><link rel="preload" as="image" href="img/field-l-bone.webp" media="(min-aspect-ratio: 1/1)">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<canvas id="c" aria-hidden="true"></canvas>
-<header><h1 id="title">Skill tree</h1><p id="sub"></p></header>
-<button id="back" hidden>Whole tree</button>
-<nav id="areas" aria-label="Areas"></nav>
-<section id="card" aria-live="polite" hidden><h2></h2><p class="d"></p><p class="m"></p></section>
-<footer><button id="play">Watch it grow</button><p id="new"></p></footer>
-<noscript>Please turn on JavaScript to see the tree.</noscript>
+<main id="field">
+  <div id="tissue"><i class="calm"></i><i class="lit"></i><div id="cells"></div></div>
+  <header><h1>AMARA Brain Neurons</h1><p id="count"></p></header>
+  <footer><p id="news" aria-live="polite"></p><button id="replay">Watch it learn</button></footer>
+</main>
+<section id="branch" hidden aria-labelledby="name">
+  <div class="strip" aria-hidden="true"><i class="calm"></i><i class="lit"></i></div>
+  <div class="head"><h2 id="name" tabindex="-1"></h2><button id="back">All six</button></div>
+  <p id="about"></p>
+  <ol id="spines"></ol>
+</section>
+<noscript>Please turn on JavaScript to see the neurons.</noscript>
 <script src="app.js"></script>
 </body>
 </html>
