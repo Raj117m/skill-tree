@@ -86,6 +86,7 @@
   {"a": "mind", "n": "Second-order thinking", "d": "After the first result, ask what everyone does next.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Picture before code", "d": "Start from a real or made photograph, never from drawn dots.", "on": "2026-12-26", "used": true},
   {"a": "sell", "n": "Fewer choices", "d": "One clear offer, or two that are truly different, never three look-alikes.", "on": "2026-12-26", "used": false},
-  {"a": "soft", "n": "Fifteen visual worlds", "d": "Pick the style that fits the owner's trade before drawing.", "on": "2026-12-26", "used": false}
+  {"a": "soft", "n": "Fifteen visual worlds", "d": "Pick the style that fits the owner's trade before drawing.", "on": "2026-12-26", "used": false},
+  {"a": "soft", "n": "Carry the hard part", "d": "Work that cannot be removed goes to the software, not the customer.", "on": "2026-12-26", "used": false}
  ]
 }
