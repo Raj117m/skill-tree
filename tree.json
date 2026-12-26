@@ -88,6 +88,7 @@
   {"a": "sell", "n": "Fewer choices", "d": "One clear offer, or two that are truly different, never three look-alikes.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Fifteen visual worlds", "d": "Pick the style that fits the owner's trade before drawing.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Carry the hard part", "d": "Work that cannot be removed goes to the software, not the customer.", "on": "2026-12-26", "used": false},
-  {"a": "soft", "n": "Pages that travel", "d": "Scrolling moves you through a real place, one thing at a time.", "on": "2026-12-26", "used": true}
+  {"a": "soft", "n": "Pages that travel", "d": "Scrolling moves you through a real place, one thing at a time.", "on": "2026-12-26", "used": true},
+  {"a": "reel", "n": "One prop tells it", "d": "A single real-looking object in the shot acts out every line he says.", "on": "2026-12-26", "used": true}
  ]
 }
