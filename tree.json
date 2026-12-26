@@ -95,6 +95,7 @@
   {"a": "soft", "n": "Scroll films", "d": "Sites where scrolling moves the camera, checked at every stop.", "on": "2026-12-26", "used": false},
   {"a": "mind", "n": "Show how it works", "d": "One question becomes a 3D model you can turn, open and test.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Small movements", "d": "Adds one or two tiny movements that each do a job, like hold to confirm a delete.", "on": "2026-12-26", "used": false},
-  {"a": "reel", "n": "Styles made in code", "d": "Animates one idea in paper, blueprint or clay, then checks and fixes its own frames.", "on": "2026-12-26", "used": false}
+  {"a": "reel", "n": "Styles made in code", "d": "Animates one idea in paper, blueprint or clay, then checks and fixes its own frames.", "on": "2026-12-26", "used": false},
+  {"a": "sell", "n": "Fix the leak first", "d": "Finds the one place a shop loses money and fixes that before anything else.", "on": "2026-12-26", "used": false}
  ]
 }
