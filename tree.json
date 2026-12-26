@@ -90,6 +90,7 @@
   {"a": "soft", "n": "Carry the hard part", "d": "Work that cannot be removed goes to the software, not the customer.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Pages that travel", "d": "Scrolling moves you through a real place, one thing at a time.", "on": "2026-12-26", "used": true},
   {"a": "reel", "n": "One prop tells it", "d": "A single real-looking object in the shot acts out every line he says.", "on": "2026-12-26", "used": true},
-  {"a": "soft", "n": "References first", "d": "Look at three to five of the best real examples before the first line.", "on": "2026-12-26", "used": false}
+  {"a": "soft", "n": "References first", "d": "Look at three to five of the best real examples before the first line.", "on": "2026-12-26", "used": false},
+  {"a": "reel", "n": "The clean list reel", "d": "Real thing on top, speaker below, one boxed word at a time.", "on": "2026-12-26", "used": false}
  ]
 }
