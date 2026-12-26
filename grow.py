@@ -23,7 +23,9 @@ def seen(): return set(SEEN.read_text(encoding="utf-8").split("\n")) if SEEN.exi
 def main(a):
     if a and a[0] == "check":
         new = sorted(folders() - seen()); return print("Brain page is up to date" if not new else "NOT ON THE BRAIN PAGE YET: " + ", ".join(new) + " | add each with grow.py add, then grow.py seen FOLDER")
-    if a and a[0] == "seen": SEEN.write_text("\n".join(sorted(seen() | (folders() if a[1:] == ["--all"] else set(a[1:])))), encoding="utf-8"); return print("noted")
+    if a and a[0] == "seen":
+        if "--all" in a: sys.exit("no: add each one to the page first, that shortcut once hid 60 skills")      # 2026-12-26
+        SEEN.write_text("\n".join(sorted(seen() | set(a[1:]))), encoding="utf-8"); return print("noted")
     if not a or a[0] not in ("add", "used", "area"): sys.exit(__doc__)
     git("pull", "-q", "--rebase"); t = json.loads(F.read_text(encoding="utf-8")); ids = {x["id"] for x in t["areas"]}; find = lambda n: next((i for i in t["items"] if i["n"].lower() == n.lower()), None)
     if a[0] == "used":
