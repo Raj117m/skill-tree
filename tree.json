@@ -202,6 +202,7 @@
   {"a": "reel", "n": "Direct, don't describe", "d": "Decide the look, the one big moment and the pause before asking.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Endings that react", "d": "The last screen shows the thing and answers what you do.", "on": "2026-12-26", "used": false},
   {"a": "soft", "n": "Show what is taken", "d": "Booked times are crossed out, so nobody has to ask.", "on": "2026-12-26", "used": false},
-  {"a": "sell", "n": "The council", "d": "Three expert methods argue, one is picked to disagree, then one small test decides.", "on": "2026-12-26", "used": false}
+  {"a": "sell", "n": "The council", "d": "Three expert methods argue, one is picked to disagree, then one small test decides.", "on": "2026-12-26", "used": false},
+  {"a": "sell", "n": "Know the shop first", "d": "Three questions before writing a word, so advice fits only them.", "on": "2026-12-26", "used": false}
  ]
 }
