@@ -1,11 +1,11 @@
-import * as T from 'three';
+import * as T from './vendor/three.min.js';
 const $ = s => document.querySelector(s), still = matchMedia('(prefers-reduced-motion: reduce)').matches, mix = (a, b, t) => a + (b - a) * t, cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), day = s => new Date(s + 'T00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long' });
 const { areas, items } = await fetch('tree.json?t=' + Math.floor(Date.now() / 6e4)).then(r => r.json()), latest = items.reduce((m, i) => i.on > m ? i.on : m, ''), fresh = items.filter(i => i.on === latest), last = fresh[fresh.length - 1];
 
 /* ---------- the road: area, its skills newest first, next area ---------- */
 const GAP = 3.1, stops = []; let s = 7;
 areas.forEach((a, k) => { a.list = items.filter(i => i.a === a.id).reverse(); stops.push({ area: a, s }); a.s = s; s += 6.2; a.list.forEach((it, j) => { stops.push({ it, area: a, s, side: (j + k) % 2 ? 1 : -1, j }); s += GAP; }); s += 5; });
-const END = s; $('#road').innerHTML = '<section style="height:255vh"></section>' + stops.map(p => p.it ? `<section><h3>${p.it.n}</h3><p>${p.it.d}</p></section>` : `<section class="area"><h2>${p.area.name}</h2><p>${p.area.line}</p></section>`).join('') + '<section style="height:70vh"></section>';
+const END = s; $('#road').innerHTML = '<section class="in"></section>' + stops.map(p => p.it ? `<section><h3>${p.it.n}</h3><p>${p.it.d}</p></section>` : `<section class="area"><h2>${p.area.name}</h2><p>${p.area.line}</p></section>`).join('') + '<section class="end"></section>';
 $('#labels').setAttribute('aria-hidden', 'true'); $('#labels').innerHTML = stops.map(p => p.it ? `<div class="tag${p.it === last ? ' new' : ''}"><b>${p.it.n}</b><p>${p.it.d}</p><small>${p.it === last ? 'Just learned, ' + day(p.it.on) : p.it.used ? 'Used in real work' : 'Learned, not used yet'}</small></div>` : `<div class="tag area"><b>${p.area.name}</b><p>${p.area.line}. ${p.area.list.length} skills.</p></div>`).join(''); [...$('#labels').children].forEach((e, i) => stops[i].el = e);
 $('#count').textContent = `${items.length} skills on one living nerve. The brightest branch was just learned.`;
 
@@ -107,7 +107,7 @@ function frame(now) {
 const go = i => wide > .2 ? flyTo(i) : jump(i), first = a => stops.findIndex(p => !p.it && p.area === a);
 $('#newest').onclick = () => go(stops.findIndex(p => p.it === last)); $('#names').onclick = e => { const b = e.target.closest('button'), p = e.detail && nearest(e.clientX, e.clientY, 11); if (b) flyTo(p ? stops.findIndex(q => q.it === p.it) : first(areas[b.dataset.i])); };
 addEventListener('click', e => { if (wide < .9 || e.target.closest('button,dialog')) return; const p = nearest(e.clientX, e.clientY, 30); if (p) flyTo(stops.findIndex(q => q.it === p.it)); }); addEventListener('pointermove', e => { if (e.pointerType === 'mouse') pick(wide > .9 && !fly ? nearest(e.clientX, e.clientY, 22) : null); });
-const menu = $('#map'); $('#map ul').innerHTML = `<li><button data-i="-1"><i class="em"></i><b>The whole brain</b><span>${items.length} skills, seen at once</span></button></li>` + areas.map((a, i) => `<li><button data-i="${i}"><i style="background-image:url(img/menu-${i % 6}.webp)"></i><b>${a.name}</b><span>${a.line}</span></button></li>`).join('');
+const menu = $('#map'); $('#map ul').innerHTML = `<li><button data-i="-1"><i class="em"></i><b>The whole brain</b><span>${items.length} skills, seen at once</span></button></li>` + areas.map((a, i) => `<li><button data-i="${i}"><i class="m${i % 6}"></i><b>${a.name}</b><span>${a.line}</span></button></li>`).join('');
 $('#where').onclick = () => { const w = wide > .5 ? -1 : areas.indexOf(here.area); document.querySelectorAll('#map li button').forEach(b => { b.toggleAttribute('aria-current', +b.dataset.i === w); }); menu.showModal(); menu.querySelector('[aria-current]')?.focus({ preventScroll: true }); };
 menu.onclick = e => { const b = e.target.closest('li button'); if (e.target === menu) return menu.close(); if (!b) return; menu.close(); const i = +b.dataset.i; i < 0 ? flyOut() : go(first(areas[i])); };
 addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mx = e.clientX / W * 2 - 1; my = e.clientY / H * 2 - 1; } }); addEventListener('touchmove', e => { mx = (e.touches[0].clientX / W * 2 - 1) * .7; }, { passive: true }); addEventListener('touchend', () => { mx = 0; }); addEventListener('resize', () => { if (innerWidth !== lw || innerWidth > 700) { lw = innerWidth; measure(); } });
