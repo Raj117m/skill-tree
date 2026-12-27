@@ -1,6 +1,9 @@
 import * as T from './vendor/three.min.js';
 const $ = s => document.querySelector(s), still = matchMedia('(prefers-reduced-motion: reduce)').matches, mix = (a, b, t) => a + (b - a) * t, cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), day = s => new Date(s + 'T00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long' });
 const { areas, items } = await fetch('tree.json?t=' + Math.floor(Date.now() / 6e4)).then(r => r.json()), latest = items.reduce((m, i) => i.on > m ? i.on : m, ''), fresh = items.filter(i => i.on === latest), last = fresh[fresh.length - 1];
+// a page or app left open reloads itself once something new has been added
+const newer = () => document.hidden || fetch('tree.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(d => d.items.length !== items.length && location.reload()).catch(() => {});
+addEventListener('visibilitychange', newer); addEventListener('pageshow', newer); setInterval(newer, 6e4);
 
 /* ---------- the road: area, its skills newest first, next area ---------- */
 const GAP = 3.1, stops = []; let s = 7;
