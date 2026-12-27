@@ -215,6 +215,7 @@
   {"a": "grip", "n": "This is me", "d": "Tie the work to a problem you know.", "on": "2026-12-27", "used": false},
   {"a": "grip", "n": "Guess first", "d": "Guess the answer, then see what happens.", "on": "2026-12-27", "used": false},
   {"a": "grip", "n": "Just hard enough", "d": "Cut the piece until you can nearly do it.", "on": "2026-12-27", "used": false},
-  {"a": "grip", "n": "See it grow", "d": "One visible mark for each finished piece.", "on": "2026-12-27", "used": false}
+  {"a": "grip", "n": "See it grow", "d": "One visible mark for each finished piece.", "on": "2026-12-27", "used": false},
+  {"a": "grip", "n": "Stop mid-step", "d": "Leave the next small step ready.", "on": "2026-12-27", "used": false}
  ]
 }
