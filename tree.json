@@ -205,6 +205,7 @@
   {"a": "sell", "n": "The council", "d": "Three expert methods argue, one is picked to disagree, then one small test decides.", "on": "2026-12-26", "used": false},
   {"a": "sell", "n": "Know the shop first", "d": "Three questions before writing a word, so advice fits only them.", "on": "2026-12-26", "used": false},
   {"a": "flow", "n": "Limit savers", "d": "Shorten a long chat before a break, and keep one model per job.", "on": "2026-12-26", "used": false},
-  {"a": "reel", "n": "The list that fills in", "d": "Empty numbers fill as he speaks, so people wait for the last one.", "on": "2026-12-26", "used": false}
+  {"a": "reel", "n": "The list that fills in", "d": "Empty numbers fill as he speaks, so people wait for the last one.", "on": "2026-12-26", "used": false},
+  {"a": "mind", "n": "Teach, don't hand over", "d": "Narrow an idea from one repeated bad moment, one question at a time.", "on": "2026-12-27", "used": false}
  ]
 }
