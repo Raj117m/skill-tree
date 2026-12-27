@@ -218,6 +218,7 @@
   {"a": "grip", "n": "See it grow", "d": "One visible mark for each finished piece.", "on": "2026-12-27", "used": false},
   {"a": "grip", "n": "Stop mid-step", "d": "Leave the next small step ready.", "on": "2026-12-27", "used": false},
   {"a": "soft", "n": "Five last questions", "d": "Five checks before a screen is shown.", "on": "2026-12-27", "used": false},
-  {"a": "reel", "n": "The bookshelf", "d": "A set on shelves that fills in as you speak.", "on": "2026-12-27", "used": false}
+  {"a": "reel", "n": "The bookshelf", "d": "A set on shelves that fills in as you speak.", "on": "2026-12-27", "used": false},
+  {"a": "soft", "n": "3D site parts", "d": "Which tool does which job on a 3D site.", "on": "2026-12-27", "used": false}
  ]
 }
