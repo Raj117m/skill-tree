@@ -44,6 +44,11 @@
    "id": "run",
    "name": "Running itself",
    "line": "How AMARA learns and repairs"
+  },
+  {
+   "id": "grip",
+   "name": "Interest",
+   "line": "Ways to make real work interesting"
   }
  ],
  "items": [
