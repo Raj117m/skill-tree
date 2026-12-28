@@ -49,6 +49,11 @@
    "id": "grip",
    "name": "Interest",
    "line": "Ways to make real work interesting"
+  },
+  {
+   "id": "plan",
+   "name": "Manager",
+   "line": "Plans the day and keeps track"
   }
  ],
  "items": [
