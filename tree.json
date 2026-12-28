@@ -226,6 +226,7 @@
   {"a": "reel", "n": "The bookshelf", "d": "A set on shelves that fills in as you speak.", "on": "2026-12-27", "used": false},
   {"a": "soft", "n": "3D site parts", "d": "Which tool does which job on a 3D site.", "on": "2026-12-27", "used": false},
   {"a": "plan", "n": "Day planner", "d": "Turns a spoken list into a timed day.", "on": "2026-12-28", "used": false},
-  {"a": "grip", "n": "Story with a bet", "d": "Odd scene, your guess, then the turn.", "on": "2026-12-28", "used": false}
+  {"a": "grip", "n": "Story with a bet", "d": "Odd scene, your guess, then the turn.", "on": "2026-12-28", "used": false},
+  {"a": "sell", "n": "Own the calls", "d": "Catch local searches, then sell the calls.", "on": "2026-12-28", "used": false}
  ]
 }
