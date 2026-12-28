@@ -309,6 +309,7 @@
   {"a": "reel", "n": "The word stands still", "d": "One word never moves while the whole world behind it changes on the beat.", "on": "2026-12-28", "used": false, "l": ["Hand the eye over", "Words behind things"]},
   {"a": "reel", "n": "Freeze, then introduce", "d": "Stop time mid-fall, visit each product with its name, then let it all drop.", "on": "2026-12-28", "used": false, "l": ["Object starts the shot", "Ten words of action"]},
   {"a": "reel", "n": "Twelve looks for a person", "d": "Aura, pixel stretch, MRI, depth slices: named looks. One a reel, tied to the words.", "on": "2026-12-28", "used": false, "l": ["Seventeen named effects", "Ten looks by name"]},
-  {"a": "find", "n": "India's list of itches", "d": "Over ten thousand real complaints from India, already written down. Start there.", "on": "2026-12-28", "used": false, "l": ["Five idea moves", "Hard doors, fewer rivals"]}
+  {"a": "find", "n": "India's list of itches", "d": "Over ten thousand real complaints from India, already written down. Start there.", "on": "2026-12-28", "used": false, "l": ["Five idea moves", "Hard doors, fewer rivals"]},
+  {"a": "plan", "n": "Truth per hour", "d": "A first version is for finding out fast. Measure truth learned per hour of work.", "on": "2026-12-28", "used": false, "l": ["Five gates", "Show the zeros too"]}
  ]
 }
