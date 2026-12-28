@@ -228,6 +228,7 @@
   {"a": "plan", "n": "Day planner", "d": "Turns a spoken list into a timed day.", "on": "2026-12-28", "used": false},
   {"a": "grip", "n": "Story with a bet", "d": "Odd scene, your guess, then the turn.", "on": "2026-12-28", "used": false},
   {"a": "sell", "n": "Own the calls", "d": "Catch local searches, then sell the calls.", "on": "2026-12-28", "used": false},
-  {"a": "mind", "n": "First principles", "d": "Break it down to what cannot be removed.", "on": "2026-12-28", "used": false}
+  {"a": "mind", "n": "First principles", "d": "Break it down to what cannot be removed.", "on": "2026-12-28", "used": false},
+  {"a": "soft", "n": "One thing in colour", "d": "Keep all quiet; colour only what is sold.", "on": "2026-12-28", "used": false}
  ]
 }
