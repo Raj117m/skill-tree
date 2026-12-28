@@ -299,6 +299,7 @@
   {"a": "reel", "n": "Ten words of action", "d": "Hit stop, follow-through, speed ramp, orbit: ten words that make movement feel real.", "on": "2026-12-28", "used": false, "l": ["Seventeen named effects", "Every shot its own move"]},
   {"a": "reel", "n": "Words inside the scene", "d": "Type is an object in the world, lit and moved like the rest.", "on": "2026-12-28", "used": false, "l": ["Words behind things", "World made of light"]},
   {"a": "sell", "n": "Name on the cup", "d": "Put the guest's name on what they hold, and make the making visible.", "on": "2026-12-28", "used": false, "l": ["Story with a bet", "Tell people it exists"]},
-  {"a": "find", "n": "Throwaway made to last", "d": "Take something people throw away every day and make it reusable.", "on": "2026-12-28", "used": false, "l": ["Five idea moves", "Hard doors, fewer rivals"]}
+  {"a": "find", "n": "Throwaway made to last", "d": "Take something people throw away every day and make it reusable.", "on": "2026-12-28", "used": false, "l": ["Five idea moves", "Hard doors, fewer rivals"]},
+  {"a": "sell", "n": "Count only new money", "d": "One clear offer, a set number of people a day, and only new money counts.", "on": "2026-12-28", "used": false, "l": ["Be seen before you call", "Show the zeros too"]}
  ]
 }
