@@ -290,6 +290,7 @@
   {"a": "sell", "n": "What I'd never accept", "d": "Honest rules a client should hold us to.", "on": "2026-12-28", "used": false, "l": ["Nine checks", "Choose your position"]},
   {"a": "sell", "n": "Ask while you're young", "d": "One clear question to someone experienced.", "on": "2026-12-28", "used": false, "l": ["Be seen before you call", "Time is your edge"]},
   {"a": "mind", "n": "Watching is not doing", "d": "Use one saved idea before saving the next.", "on": "2026-12-28", "used": false, "l": ["Saved becomes used", "Just hard enough"]},
-  {"a": "reel", "n": "Every shot its own move", "d": "No two shots share a move, a mechanism or a join.", "on": "2026-12-28", "used": true, "l": ["Seventeen named effects", "Hand the eye over"]}
+  {"a": "reel", "n": "Every shot its own move", "d": "No two shots share a move, a mechanism or a join.", "on": "2026-12-28", "used": true, "l": ["Seventeen named effects", "Hand the eye over"]},
+  {"a": "reel", "n": "One object per line", "d": "Each spoken line gets one real thing to look at, two colours, and one big word.", "on": "2026-12-28", "used": false}
  ]
 }
