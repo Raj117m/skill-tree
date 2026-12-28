@@ -238,6 +238,7 @@
   {"a": "sell", "n": "Nine checks", "d": "What customers check before they call a shop.", "on": "2026-12-28", "used": false},
   {"a": "soft", "n": "Show it, don't chart it", "d": "Fill the real thing, not a ring chart.", "on": "2026-12-28", "used": false},
   {"a": "reel", "n": "Impossible end", "d": "Plain start, then a true fact that does not fit.", "on": "2026-12-28", "used": false},
-  {"a": "mind", "n": "Say it after it's done", "d": "Fewer words, and results before plans.", "on": "2026-12-28", "used": false}
+  {"a": "mind", "n": "Say it after it's done", "d": "Fewer words, and results before plans.", "on": "2026-12-28", "used": false},
+  {"a": "plan", "n": "One path to paid", "d": "See the stage where most clients stop.", "on": "2026-12-28", "used": false}
  ]
 }
