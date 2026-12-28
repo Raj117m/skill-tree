@@ -235,6 +235,7 @@
   {"a": "soft", "n": "Piles, not long lists", "d": "Sort hundreds of items into piles by what to do, in plain words, twenty at a time.", "on": "2026-12-28", "used": false},
   {"a": "soft", "n": "Check the money columns", "d": "Before showing a client's figures, check the columns against each other and list skips.", "on": "2026-12-28", "used": false},
   {"a": "sell", "n": "Choose your position", "d": "Cheap price brings price shoppers.", "on": "2026-12-28", "used": false},
-  {"a": "sell", "n": "Nine checks", "d": "What customers check before they call a shop.", "on": "2026-12-28", "used": false}
+  {"a": "sell", "n": "Nine checks", "d": "What customers check before they call a shop.", "on": "2026-12-28", "used": false},
+  {"a": "soft", "n": "Show it, don't chart it", "d": "Fill the real thing, not a ring chart.", "on": "2026-12-28", "used": false}
  ]
 }
