@@ -230,6 +230,7 @@
   {"a": "sell", "n": "Own the calls", "d": "Catch local searches, then sell the calls.", "on": "2026-12-28", "used": false},
   {"a": "mind", "n": "First principles", "d": "Break it down to what cannot be removed.", "on": "2026-12-28", "used": false},
   {"a": "soft", "n": "One thing in colour", "d": "Keep all quiet; colour only what is sold.", "on": "2026-12-28", "used": false},
-  {"a": "run", "n": "Work, check, learn", "d": "Every repeated job checks itself and learns.", "on": "2026-12-28", "used": false}
+  {"a": "run", "n": "Work, check, learn", "d": "Every repeated job checks itself and learns.", "on": "2026-12-28", "used": false},
+  {"a": "find", "n": "Own before new", "d": "Check what we have before adding a tool.", "on": "2026-12-28", "used": false}
  ]
 }
