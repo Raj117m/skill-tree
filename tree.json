@@ -293,6 +293,7 @@
   {"a": "reel", "n": "Every shot its own move", "d": "No two shots share a move, a mechanism or a join.", "on": "2026-12-28", "used": true, "l": ["Seventeen named effects", "Hand the eye over"]},
   {"a": "reel", "n": "One object per line", "d": "Each spoken line gets one real thing to look at, two colours, and one big word.", "on": "2026-12-28", "used": true, "l": ["Every shot its own move", "Seventeen named effects"]},
   {"a": "soft", "n": "The finger is the button", "d": "Point at the printed card and the real thing appears. No list of photo cards.", "on": "2026-12-28", "used": false, "l": ["Show it, don't chart it", "One thing in colour"]},
-  {"a": "soft", "n": "Two soft, one deep", "d": "Two light colours plus one dark one: butter yellow, baby blue, burgundy.", "on": "2026-12-28", "used": false, "l": ["One thing in colour"]}
+  {"a": "soft", "n": "Two soft, one deep", "d": "Two light colours plus one dark one: butter yellow, baby blue, burgundy.", "on": "2026-12-28", "used": false, "l": ["One thing in colour", "Screenshot to poster"]},
+  {"a": "soft", "n": "Screenshot to poster", "d": "Huge serif headline, cut-out on top, one colour block, tiny corner text, print grain.", "on": "2026-12-28", "used": false, "l": ["Words behind things", "Two soft, one deep"]}
  ]
 }
