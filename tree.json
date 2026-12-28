@@ -253,8 +253,8 @@
   {"a": "soft", "n": "Check the money columns", "d": "Before showing a client's figures, check the columns against each other and list skips.", "on": "2026-12-28", "used": false},
   {"a": "sell", "n": "Choose your position", "d": "Cheap price brings price shoppers.", "on": "2026-12-28", "used": false, "l": ["Five gates"]},
   {"a": "sell", "n": "Nine checks", "d": "What customers check before they call a shop.", "on": "2026-12-28", "used": false, "l": ["Know Rick first"]},
-  {"a": "soft", "n": "Show it, don't chart it", "d": "Fill the real thing, not a ring chart.", "on": "2026-12-28", "used": false, "l": ["One thing in colour"]},
-  {"a": "reel", "n": "Impossible end", "d": "Plain start, then a true fact that does not fit.", "on": "2026-12-28", "used": false, "l": ["Story with a bet"]},
+  {"a": "soft", "n": "Show it, don't chart it", "d": "Fill the real thing, not a ring chart.", "on": "2026-12-28", "used": true, "l": ["One thing in colour"]},
+  {"a": "reel", "n": "Impossible end", "d": "Plain start, then a true fact that does not fit.", "on": "2026-12-28", "used": true, "l": ["Story with a bet"]},
   {"a": "mind", "n": "Say it after it's done", "d": "Fewer words, and results before plans.", "on": "2026-12-28", "used": false, "l": ["Change the room"]},
   {"a": "plan", "n": "One path to paid", "d": "See the stage where most clients stop.", "on": "2026-12-28", "used": false, "l": ["Five gates"]},
   {"a": "find", "n": "Saved becomes used", "d": "Every saved reel ends as something we use.", "on": "2026-12-28", "used": false, "l": ["Lessons fire themselves"]},
@@ -265,7 +265,7 @@
   {"a": "reel", "n": "Fill the frame, then burst", "d": "Moments pile up, then cut on the beat.", "on": "2026-12-28", "used": false, "l": ["Wide, medium, close"]},
   {"a": "reel", "n": "Words behind things", "d": "Big words stand between the layers.", "on": "2026-12-28", "used": true, "l": ["World made of light"]},
   {"a": "reel", "n": "Hand the eye over", "d": "One thing stays put while the world swaps.", "on": "2026-12-28", "used": true, "l": ["Object starts the shot", "One world, upgraded"]},
-  {"a": "reel", "n": "Object starts the shot", "d": "Every graphic arrives for a physical reason.", "on": "2026-12-28", "used": false, "l": ["Hand the eye over"]},
+  {"a": "reel", "n": "Object starts the shot", "d": "Every graphic arrives for a physical reason.", "on": "2026-12-28", "used": true, "l": ["Hand the eye over"]},
   {"a": "reel", "n": "World made of light", "d": "A place built from points of light.", "on": "2026-12-28", "used": true, "l": ["Words behind things"]},
   {"a": "media", "n": "Ten looks by name", "d": "Name the look, then push it stranger.", "on": "2026-12-28", "used": false, "l": ["Five idea moves"]},
   {"a": "sell", "n": "Hard doors, fewer rivals", "d": "Strict industries have fewer sellers.", "on": "2026-12-28", "used": true, "l": ["First principles", "Nerd for true oddities"]},
@@ -289,6 +289,7 @@
   {"a": "reel", "n": "Show the zeros too", "d": "Bad months first make the good one believable.", "on": "2026-12-28", "used": false, "l": ["Numbers live on things", "Story with a bet"]},
   {"a": "sell", "n": "What I'd never accept", "d": "Honest rules a client should hold us to.", "on": "2026-12-28", "used": false, "l": ["Nine checks", "Choose your position"]},
   {"a": "sell", "n": "Ask while you're young", "d": "One clear question to someone experienced.", "on": "2026-12-28", "used": false, "l": ["Be seen before you call", "Time is your edge"]},
-  {"a": "mind", "n": "Watching is not doing", "d": "Use one saved idea before saving the next.", "on": "2026-12-28", "used": false, "l": ["Saved becomes used", "Just hard enough"]}
+  {"a": "mind", "n": "Watching is not doing", "d": "Use one saved idea before saving the next.", "on": "2026-12-28", "used": false, "l": ["Saved becomes used", "Just hard enough"]},
+  {"a": "reel", "n": "Every shot its own move", "d": "No two shots share a move, a mechanism or a join.", "on": "2026-12-28", "used": true, "l": ["Seventeen named effects", "Hand the eye over"]}
  ]
 }
