@@ -301,6 +301,7 @@
   {"a": "sell", "n": "Name on the cup", "d": "Put the guest's name on what they hold, and make the making visible.", "on": "2026-12-28", "used": false, "l": ["Story with a bet", "Tell people it exists"]},
   {"a": "find", "n": "Throwaway made to last", "d": "Take something people throw away every day and make it reusable.", "on": "2026-12-28", "used": false, "l": ["Five idea moves", "Hard doors, fewer rivals"]},
   {"a": "sell", "n": "Count only new money", "d": "One clear offer, a set number of people a day, and only new money counts.", "on": "2026-12-28", "used": false, "l": ["Be seen before you call", "Show the zeros too"]},
-  {"a": "soft", "n": "Brand brain first", "d": "Kit, voice and who it is for in one place, before making anything.", "on": "2026-12-28", "used": false, "l": ["Own before new", "Choose your position"]}
+  {"a": "soft", "n": "Brand brain first", "d": "Kit, voice and who it is for in one place, before making anything.", "on": "2026-12-28", "used": false, "l": ["Own before new", "Choose your position"]},
+  {"a": "run", "n": "Look under the hood", "d": "Slow or costly chat? Look at what fills it before changing anything.", "on": "2026-12-28", "used": false, "l": ["Own before new", "Work, check, learn"]}
  ]
 }
