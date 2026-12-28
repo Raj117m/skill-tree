@@ -297,6 +297,7 @@
   {"a": "soft", "n": "Screenshot to poster", "d": "Huge serif headline, cut-out on top, one colour block, tiny corner text, print grain.", "on": "2026-12-28", "used": false, "l": ["Words behind things", "Two soft, one deep"]},
   {"a": "sell", "n": "Break one sameness", "d": "List what every rival does the same, then break just one of them.", "on": "2026-12-28", "used": false, "l": ["Choose your position", "One thing in colour"]},
   {"a": "reel", "n": "Ten words of action", "d": "Hit stop, follow-through, speed ramp, orbit: ten words that make movement feel real.", "on": "2026-12-28", "used": false, "l": ["Seventeen named effects", "Every shot its own move"]},
-  {"a": "reel", "n": "Words inside the scene", "d": "Type is an object in the world, lit and moved like the rest.", "on": "2026-12-28", "used": false, "l": ["Words behind things", "World made of light"]}
+  {"a": "reel", "n": "Words inside the scene", "d": "Type is an object in the world, lit and moved like the rest.", "on": "2026-12-28", "used": false, "l": ["Words behind things", "World made of light"]},
+  {"a": "sell", "n": "Name on the cup", "d": "Put the guest's name on what they hold, and make the making visible.", "on": "2026-12-28", "used": false, "l": ["Story with a bet", "Tell people it exists"]}
  ]
 }
