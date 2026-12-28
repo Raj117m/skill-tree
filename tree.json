@@ -232,6 +232,7 @@
   {"a": "soft", "n": "One thing in colour", "d": "Keep all quiet; colour only what is sold.", "on": "2026-12-28", "used": false},
   {"a": "run", "n": "Work, check, learn", "d": "Every repeated job checks itself and learns.", "on": "2026-12-28", "used": false},
   {"a": "find", "n": "Own before new", "d": "Check what we have before adding a tool.", "on": "2026-12-28", "used": false},
-  {"a": "soft", "n": "Piles, not long lists", "d": "Sort hundreds of items into piles by what to do, in plain words, twenty at a time.", "on": "2026-12-28", "used": false}
+  {"a": "soft", "n": "Piles, not long lists", "d": "Sort hundreds of items into piles by what to do, in plain words, twenty at a time.", "on": "2026-12-28", "used": false},
+  {"a": "soft", "n": "Check the money columns", "d": "Before showing a client's figures, check the columns against each other and list skips.", "on": "2026-12-28", "used": false}
  ]
 }
