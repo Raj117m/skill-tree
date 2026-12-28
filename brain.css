@@ -33,3 +33,4 @@ html.fly{overflow:hidden}.out #labels,.out #start{opacity:0!important;visibility
 #tip{position:fixed;left:0;top:0;z-index:4;pointer-events:none;opacity:0;font-weight:650;font-size:17px;white-space:nowrap;text-shadow:0 0 12px var(--ink),0 0 5px var(--ink),0 1px 2px var(--ink);transition:opacity .15s}
 @media (min-aspect-ratio:1/1){#names button{font-size:21px;max-width:200px}#hint{bottom:34px}}@media (hover:hover){#names button:hover{color:var(--or)}}
 @media (max-width:350px){#names button{font-size:13px;min-height:36px;padding:0 4px;max-width:92px}}
+.tag small.with{display:block;margin-top:5px;color:#7dffa6}
