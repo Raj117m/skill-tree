@@ -303,7 +303,7 @@
   {"a": "sell", "n": "Count only new money", "d": "One clear offer, a set number of people a day, and only new money counts.", "on": "2026-12-28", "used": false, "l": ["Be seen before you call", "Show the zeros too"]},
   {"a": "soft", "n": "Brand brain first", "d": "Kit, voice and who it is for in one place, before making anything.", "on": "2026-12-28", "used": false, "l": ["Own before new", "Choose your position"]},
   {"a": "run", "n": "Look under the hood", "d": "Slow or costly chat? Look at what fills it before changing anything.", "on": "2026-12-28", "used": false, "l": ["Own before new", "Work, check, learn"]},
-  {"a": "soft", "n": "One object, whole trip", "d": "One real thing stays on screen from choosing to paying; swipe, drop, slide to pack.", "on": "2026-12-28", "used": false, "l": ["The finger is the button", "One thing in colour"]},
+  {"a": "soft", "n": "One object, whole trip", "d": "One real thing stays on screen from choosing to paying; swipe, drop, slide to pack.", "on": "2026-12-28", "used": true, "l": ["The finger is the button", "One thing in colour"]},
   {"a": "soft", "n": "Thirty tiny taps", "d": "Slide to confirm, a rolling number, undo, a tick: small answers to important presses.", "on": "2026-12-28", "used": false, "l": ["One object, whole trip", "Name the effect"]},
   {"a": "soft", "n": "The letter is the thing", "d": "One letter turns into what the word means. One idea, one colour, clear when tiny.", "on": "2026-12-28", "used": false, "l": ["Screenshot to poster", "One thing in colour"]},
   {"a": "reel", "n": "The word stands still", "d": "One word never moves while the whole world behind it changes on the beat.", "on": "2026-12-28", "used": false, "l": ["Hand the eye over", "Words behind things"]},
