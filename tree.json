@@ -319,6 +319,7 @@
   {"a": "reel", "n": "One buyer, one choice", "d": "Show one person deciding on screen; it is felt faster than a chart.", "on": "2026-12-29", "used": true, "l": ["One story, ten looks", "Real light makes it real"]},
   {"a": "reel", "n": "Real light makes it real", "d": "Thin edges glow, hair moves, air has haze, eyes reflect, film has grain.", "on": "2026-12-29", "used": false, "l": ["Light is a place", "One buyer, one choice"]},
   {"a": "reel", "n": "The hook is a trap", "d": "Context first, mirror their own life, then the opposite of expected.", "on": "2026-12-29", "used": false, "l": ["Impossible end", "One buyer, one choice"]},
-  {"a": "reel", "n": "Same frame, new skin", "d": "His background edit (AI distortion)", "on": "2026-12-29", "used": false, "l": ["Words behind things"]}
+  {"a": "reel", "n": "Same frame, new skin", "d": "His background edit (AI distortion)", "on": "2026-12-29", "used": false, "l": ["Words behind things"]},
+  {"a": "reel", "n": "Toy becomes the world", "d": "His animation bar", "on": "2026-12-29", "used": false, "l": ["Real light makes it real", "Twelve looks for a person"]}
  ]
 }
