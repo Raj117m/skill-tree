@@ -323,6 +323,7 @@
   {"a": "reel", "n": "Toy becomes the world", "d": "His animation bar", "on": "2026-12-29", "used": false, "l": ["Real light makes it real", "Twelve looks for a person"]},
   {"a": "reel", "n": "The hand does the cut", "d": "Make the cut in the shot", "on": "2026-12-29", "used": false, "l": ["Object starts the shot", "Seventeen named effects"]},
   {"a": "reel", "n": "A sound for each moment", "d": "Give each event its own sound", "on": "2026-12-29", "used": false, "l": ["The hand does the cut", "Every shot its own move"]},
-  {"a": "soft", "n": "Name the look to AI", "d": "Ask for looks by their real names", "on": "2026-12-29", "used": false, "l": ["Name the effect", "Ten looks by name"]}
+  {"a": "soft", "n": "Name the look to AI", "d": "Ask for looks by their real names", "on": "2026-12-29", "used": false, "l": ["Name the effect", "Ten looks by name"]},
+  {"a": "soft", "n": "Free motion shelves", "d": "Before building web motion by hand, look at free shelves such as transitions.dev, motionsi", "on": "2026-12-29", "used": false, "l": ["Name the effect", "Thirty tiny taps"]}
  ]
 }
