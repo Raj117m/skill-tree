@@ -316,7 +316,7 @@
   {"a": "reel", "n": "Light is a place", "d": "Put lamps somewhere and let the whole room change, never just brighten.", "on": "2026-12-29", "used": true, "l": ["The room is the screen", "Freeze, then introduce"]},
   {"a": "reel", "n": "The room is the screen", "d": "Re-print a real curtain or wall so it follows real folds and shadows.", "on": "2026-12-29", "used": true, "l": ["Light is a place", "One story, ten looks"]},
   {"a": "reel", "n": "One story, ten looks", "d": "One object all through, a different kind of animation at each beat.", "on": "2026-12-29", "used": true, "l": ["The room is the screen", "One buyer, one choice"]},
-  {"a": "reel", "n": "One buyer, one choice", "d": "Show one person deciding on screen; it is felt faster than a chart.", "on": "2026-12-29", "used": false, "l": ["One story, ten looks", "Real light makes it real"]},
+  {"a": "reel", "n": "One buyer, one choice", "d": "Show one person deciding on screen; it is felt faster than a chart.", "on": "2026-12-29", "used": true, "l": ["One story, ten looks", "Real light makes it real"]},
   {"a": "reel", "n": "Real light makes it real", "d": "Thin edges glow, hair moves, air has haze, eyes reflect, film has grain.", "on": "2026-12-29", "used": false, "l": ["Light is a place", "One buyer, one choice"]},
   {"a": "reel", "n": "The hook is a trap", "d": "Context first, mirror their own life, then the opposite of expected.", "on": "2026-12-29", "used": false, "l": ["Impossible end", "One buyer, one choice"]}
  ]
