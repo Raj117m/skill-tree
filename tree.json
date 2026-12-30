@@ -333,6 +333,6 @@
   {"a": "reel", "n": "Fold one shot into next", "d": "Two very different shots, one anchor object, a made clip that travels between them.", "on": "2026-12-30", "used": false, "l": ["The hand does the cut"]},
   {"a": "reel", "n": "The list fills as you talk", "d": "Empty numbered slots fill as each is named, example above the speaker.", "on": "2026-12-30", "used": false, "l": ["A picture per line", "Seventeen named effects"]},
   {"a": "reel", "n": "Light sweeps colour in", "d": "Open in black and white, let one line of light bring the colour in, keep it.", "on": "2026-12-30", "used": true, "l": ["Every shot its own move", "One story, ten looks"]},
-  {"a": "reel", "n": "Figures made of light", "d": "Glowing people on deep black, a slow push and one red thing to follow.", "on": "2026-12-30", "used": false, "l": ["Light sweeps colour in", "One buyer, one choice"]}
+  {"a": "reel", "n": "Figures made of light", "d": "Glowing people on deep black, a slow push and one red thing to follow.", "on": "2026-12-30", "used": true, "l": ["Light sweeps colour in", "One buyer, one choice"]}
  ]
 }
