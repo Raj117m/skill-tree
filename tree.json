@@ -338,6 +338,7 @@
   {"a": "reel", "n": "One lamp set-up, held", "d": "Keep the person still, choose one lamp plan, hold it all film", "on": "2026-12-30", "used": true, "l": ["Cartoon host explains", "One story, ten looks"]},
   {"a": "reel", "n": "A list that fills itself", "d": "Show the empty list early so people wait for it to fill", "on": "2026-12-30", "used": false, "l": ["One story, ten looks", "A sound for each moment"]},
   {"a": "reel", "n": "Giant subject, fat title", "d": "Huge subject, one fat title, one colour, tiny text, a spin", "on": "2026-12-30", "used": true, "l": ["A list that fills itself", "One lamp set-up, held"]},
-  {"a": "reel", "n": "One odd drawing per line", "d": "Same simple figure, one strange clear picture per sentence", "on": "2026-12-30", "used": false, "l": ["Cartoon host explains", "A list that fills itself"]}
+  {"a": "reel", "n": "One odd drawing per line", "d": "Same simple figure, one strange clear picture per sentence", "on": "2026-12-30", "used": false, "l": ["Cartoon host explains", "A list that fills itself"]},
+  {"a": "sell", "n": "Kaan", "d": "Keeps what clients really said, in their own words, so the work starts from their problem", "on": "2026-12-30", "used": true}
  ]
 }
