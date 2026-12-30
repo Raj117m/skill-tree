@@ -329,6 +329,7 @@
   {"a": "reel", "n": "Turn the real place odd", "d": "Start on a real shot, then change one thing hard: colour, a giant shape, or a repeat.", "on": "2026-12-29", "used": false},
   {"a": "reel", "n": "A picture per line", "d": "One moving picture and one bold word for every spoken line, on a plain dark ground.", "on": "2026-12-30", "used": false, "l": ["One object per line", "The word stands still"]},
   {"a": "reel", "n": "Phone as cinema camera", "d": "Free camera app, 24 fps, shutter 1/48, locked white balance, a LUT to preview.", "on": "2026-12-30", "used": false, "l": ["Real light makes it real", "The hand does the cut"]},
-  {"a": "flow", "n": "Speed only the slow part", "d": "Measure, rebuild only the slowest piece, keep it only if results match.", "on": "2026-12-30", "used": false, "l": ["Look under the hood", "Work, check, learn"]}
+  {"a": "flow", "n": "Speed only the slow part", "d": "Measure, rebuild only the slowest piece, keep it only if results match.", "on": "2026-12-30", "used": false, "l": ["Look under the hood", "Work, check, learn"]},
+  {"a": "reel", "n": "Fold one shot into next", "d": "Two very different shots, one anchor object, a made clip that travels between them.", "on": "2026-12-30", "used": false, "l": ["The hand does the cut"]}
  ]
 }
