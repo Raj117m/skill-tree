@@ -344,6 +344,7 @@
   {"a": "plan", "n": "Change one, count again", "d": "Count, change one thing, count the same way, then say what moved", "on": "2026-12-31", "used": false, "l": ["Truth per hour", "Count only new money"]},
   {"a": "sell", "n": "Third grade words", "d": "Same meaning, easier words: rewrite until a child could follow it", "on": "2026-12-31", "used": true, "l": ["Ten words of action", "Change one, count again"]},
   {"a": "reel", "n": "Speak in editor words", "d": "Name every cut by its real name, so each join has a reason.", "on": "2026-12-31", "used": false, "l": ["A list that fills itself", "Every shot its own move"]},
-  {"a": "reel", "n": "Eleven effect moves", "d": "A menu of eleven moves; each shot gets a different one.", "on": "2026-12-31", "used": false, "l": ["Every shot its own move", "Speak in editor words"]}
+  {"a": "reel", "n": "Eleven effect moves", "d": "A menu of eleven moves; each shot gets a different one.", "on": "2026-12-31", "used": false, "l": ["Every shot its own move", "Speak in editor words"]},
+  {"a": "reel", "n": "Four two one week", "d": "Four talks, two days in the life, one story, every week.", "on": "2026-12-31", "used": false, "l": ["One object per line"]}
  ]
 }
