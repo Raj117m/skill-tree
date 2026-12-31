@@ -345,8 +345,9 @@
   {"a": "sell", "n": "Third grade words", "d": "Same meaning, easier words: rewrite until a child could follow it", "on": "2026-12-31", "used": true, "l": ["Ten words of action", "Change one, count again"]},
   {"a": "reel", "n": "Speak in editor words", "d": "Name every cut by its real name, so each join has a reason.", "on": "2026-12-31", "used": false, "l": ["A list that fills itself", "Every shot its own move"]},
   {"a": "reel", "n": "Eleven effect moves", "d": "A menu of eleven moves; each shot gets a different one.", "on": "2026-12-31", "used": false, "l": ["Every shot its own move", "Speak in editor words"]},
-  {"a": "reel", "n": "Four two one week", "d": "Four talks, two days in the life, one story, every week.", "on": "2026-12-31", "used": false, "l": ["One object per line"]},
+  {"a": "reel", "n": "Four two one week", "d": "Four talks, two days in the life, one story, every week.", "on": "2026-12-31", "used": false, "l": ["One object per line", "Card turns with the list"]},
   {"a": "reel", "n": "Word wall behind the head", "d": "The main line in tall rows behind the head, examples in front.", "on": "2026-12-31", "used": false, "l": ["Giant subject, fat title"]},
-  {"a": "reel", "n": "One real set per fact", "d": "Every fact gets its own touchable set; the name stays still.", "on": "2026-12-31", "used": false, "l": ["One lamp set-up, held", "One object per line"]}
+  {"a": "reel", "n": "One real set per fact", "d": "Every fact gets its own touchable set; the name stays still.", "on": "2026-12-31", "used": false, "l": ["One lamp set-up, held", "One object per line"]},
+  {"a": "reel", "n": "Card turns with the list", "d": "A list fills as you speak and one card turns for each item.", "on": "2026-12-31", "used": false, "l": ["A list that fills itself", "Word wall behind the head"]}
  ]
 }
