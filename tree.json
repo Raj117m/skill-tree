@@ -342,6 +342,7 @@
   {"a": "sell", "n": "Kaan", "d": "Keeps what clients really said, in their own words, so the work starts from their problem", "on": "2026-12-30", "used": true},
   {"a": "sell", "n": "Read the price behind free", "d": "Check the price, limit and place covered before joining a free tool", "on": "2026-12-31", "used": false, "l": ["Truth per hour", "Count only new money"]},
   {"a": "plan", "n": "Change one, count again", "d": "Count, change one thing, count the same way, then say what moved", "on": "2026-12-31", "used": false, "l": ["Truth per hour", "Count only new money"]},
-  {"a": "sell", "n": "Third grade words", "d": "Same meaning, easier words: rewrite until a child could follow it", "on": "2026-12-31", "used": true, "l": ["Ten words of action", "Change one, count again"]}
+  {"a": "sell", "n": "Third grade words", "d": "Same meaning, easier words: rewrite until a child could follow it", "on": "2026-12-31", "used": true, "l": ["Ten words of action", "Change one, count again"]},
+  {"a": "reel", "n": "Speak in editor words", "d": "Name every cut by its real name, so each join has a reason.", "on": "2026-12-31", "used": false, "l": ["A list that fills itself", "Every shot its own move"]}
  ]
 }
