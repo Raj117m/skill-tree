@@ -340,6 +340,7 @@
   {"a": "reel", "n": "Giant subject, fat title", "d": "Huge subject, one fat title, one colour, tiny text, a spin", "on": "2026-12-30", "used": true, "l": ["A list that fills itself", "One lamp set-up, held"]},
   {"a": "reel", "n": "One odd drawing per line", "d": "Same simple figure, one strange clear picture per sentence", "on": "2026-12-30", "used": false, "l": ["Cartoon host explains", "A list that fills itself"]},
   {"a": "sell", "n": "Kaan", "d": "Keeps what clients really said, in their own words, so the work starts from their problem", "on": "2026-12-30", "used": true},
-  {"a": "sell", "n": "Read the price behind free", "d": "Check the price, limit and place covered before joining a free tool", "on": "2026-12-31", "used": false, "l": ["Truth per hour", "Count only new money"]}
+  {"a": "sell", "n": "Read the price behind free", "d": "Check the price, limit and place covered before joining a free tool", "on": "2026-12-31", "used": false, "l": ["Truth per hour", "Count only new money"]},
+  {"a": "plan", "n": "Change one, count again", "d": "Count, change one thing, count the same way, then say what moved", "on": "2026-12-31", "used": false, "l": ["Truth per hour", "Count only new money"]}
  ]
 }
