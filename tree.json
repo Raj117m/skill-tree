@@ -351,6 +351,7 @@
   {"a": "reel", "n": "Card turns with the list", "d": "A list fills as you speak and one card turns for each item.", "on": "2026-12-31", "used": true, "l": ["A list that fills itself", "Word wall behind the head"]},
   {"a": "reel", "n": "Fat satin captions", "d": "One huge satin word, small words over it, partly behind the head.", "on": "2026-12-31", "used": true, "l": ["Word wall behind the head", "Eleven effect moves"]},
   {"a": "reel", "n": "Answer one phone call", "d": "One call, and each service happens around him as a joke", "on": "2026-12-31", "used": false, "l": ["One odd drawing per line", "One buyer, one choice"]},
-  {"a": "sell", "n": "Check the mail stamp", "d": "Mail yourself first and see if Gmail can prove who sent it", "on": "2026-12-31", "used": false, "l": ["Read the price behind free", "Third grade words"]}
+  {"a": "sell", "n": "Check the mail stamp", "d": "Mail yourself first and see if Gmail can prove who sent it", "on": "2026-12-31", "used": false, "l": ["Read the price behind free", "Third grade words"]},
+  {"a": "soft", "n": "Quick patch", "d": "Puts a small change online in one command, checks it first, and can take it back.", "on": "2027-01-02", "used": true}
  ]
 }
